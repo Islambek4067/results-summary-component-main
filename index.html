@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/images/favicon-32x32.png"
+    />
+
+    <title>Frontend Mentor | Results summary component</title>
+
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&family=Playfair:ital,opsz,wght@0,5..1200,700;1,5..1200,700&display=swap");
+      *{
+        font-family: "Hanken Grotesk", sans-serif; ;
+      }
+      body {
+        background-color: hsl(221, 100%, 96%);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+      }
+      .container {
+        border-radius: 20px;
+        background-color: white;
+        display: flex;
+        justify-content: center;
+        height: 350px;
+      }
+      .left-box {
+        border-radius: 20px;
+        text-align: center;
+        background: linear-gradient(hsl(252, 100%, 67%), hsl(241, 81%, 54%));
+        color: white;
+        flex: 1;
+        width: 350px;
+      }
+      .right-box {
+        border-radius: 0 20px 20px 0;
+        background-color: white;
+        color: hsl(240, 34%, 46%);
+        flex: 1;
+      }
+      .stats {
+        align-items: center;
+        display: flex;
+        justify-content: space-around;
+        background-color: hsl(0, 5%, 16%);
+        width: 85%;
+        height: 40px;
+        border-radius: 10px;
+        margin: 10px auto;
+      }
+      .box {
+        display: flex;
+        gap: 10px;
+      }
+      .red {
+        background-color: hsla(0, 100%, 67%, 0.196);
+      }
+      .yellow {
+        background-color: hsl(39, 100%, 56%, 0.196);
+      }
+      .blue {
+        background-color: hsl(234, 85%, 45%, 0.196);
+      }
+      .green {
+        background-color: hsl(166, 100%, 37%, 0.196);
+      }
+      h4 {
+        margin-left: 25px;
+        color: hsl(224, 30%, 27%);
+      }
+      button {
+        color: aliceblue;
+        margin-top: 20px;
+        background-color: hsl(224, 30%, 27%);
+        border: none;
+        width: 85%;
+        padding-top: 15px;
+        padding-bottom: 15px;
+        margin-left: 20px;
+        border-radius: 30px;
+      }
+      .circle {
+        display: flex;
+        flex-direction: column;
+        background: linear-gradient(
+          hsla(256, 72%, 46%, 1),
+          hsla(241, 72%, 46%, 0)
+        );
+        width: 130px;
+        height: 130px;
+        border-radius: 50%;
+        margin-left: 60px;
+      }
+
+      .element-in-circle {
+        margin: 0;
+        padding: 0;
+      }
+      .paragraph{
+        font-size: 13px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="left-box">
+        <p>Your Result</p>
+        <div class="circle">
+          <div>
+            <p
+              class="element-in-circle"
+              style="
+                font-size: 60px;
+                margin-top: 20px;
+                font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial,
+                  sans-serif;
+              "
+            >
+              76
+            </p>
+            <p class="element-in-circle">of 100</p>
+          </div>
+        </div>
+
+        <h2>Great</h2>
+        <p class="paragraph">
+          You scored higher than 65% of <br />
+          the people who have taken <br />
+          these tests.
+        </p>
+      </div>
+      <div class="right-box">
+        <h4>Summary</h4>
+        <div class="stats red">
+          <div class="box">
+            <img src="assets/images/icon-reaction.svg" alt="memory icon" />
+            <p>Reaction</p>
+          </div>
+          <div>
+            <p>80 / 100</p>
+          </div>
+        </div>
+        <div class="stats yellow">
+          <div class="box">
+            <img src="assets/images/icon-memory.svg" alt="reaction icon" />
+            <p>Memory</p>
+          </div>
+          <div>
+            <p>92 / 100</p>
+          </div>
+        </div>
+        <div class="stats green">
+          <div class="box">
+            <img src="assets/images/icon-verbal.svg" alt="verbal icon" />
+            <p>Verbal</p>
+          </div>
+          <div>
+            <p>61 / 100</p>
+          </div>
+        </div>
+        <div class="stats blue">
+          <div class="box">
+            <img src="assets/images/icon-visual.svg" alt="visual icon" />
+            <p>Visual</p>
+          </div>
+          <div>
+            <p>72 / 100</p>
+          </div>
+        </div>
+
+        <button>Continue</button>
+      </div>
+    </div>
+  </body>
+</html>
